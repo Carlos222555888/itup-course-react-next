@@ -1,0 +1,44 @@
+.form,
+.filters,
+.item {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.input {
+  flex: 1;
+  padding: 0.5rem;
+  font: inherit;
+}
+.button,
+.delete {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.button[aria-pressed="true"] {
+  font-weight: bold;
+  background: #e5e7eb;
+}
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.item {
+  justify-content: space-between;
+}
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.delete {
+  font-size: 0.85rem;
+}
+.empty {
+  opacity: 0.7;
+}
